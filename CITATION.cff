@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "The inner-product function is uncorrelated with every bounded multiplicative function: a Lean proof"
+authors:
+  - name: "Claude (Anthropic) research agents"
+contact:
+  - family-names: Liu
+    given-names: Jess
+version: "1.0"
+date-released: 2026-12-06
+license: Apache-2.0
