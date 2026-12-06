@@ -19,8 +19,8 @@ G. Kalai, MathOverflow question 97261 (2012), after asking for Möbius randomnes
 > quadratic polynomial.
 
 T. Tao answered the Rudin–Shapiro case on MathOverflow (2012). G. Kalai, M. Kumar and B. L. Volk (arXiv:2611.21201,
-2026) state the case of polynomials over ℤ/pℤ of polylogarithmic degree as a conjecture, and note that in degree 2
-only the Rudin–Shapiro case was settled. This repository proves one more degree-2 case: the inner-product function,
+2026) state the case of polynomials over ℤ/pℤ of polylogarithmic degree as a conjecture, and cite the Rudin–Shapiro
+case as the degree-2 special case settled by Tao. This repository proves one more degree-2 case: the inner-product function,
 the standard full-rank ("bent") quadratic. It is a partial result toward that conjecture, not a proof of it.
 
 IP_n is not in AC⁰ and its Walsh algebra norm is 2^{n/2}, the maximum possible, so the algebra-norm lemma of
