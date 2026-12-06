@@ -1,6 +1,6 @@
 # The inner-product function is uncorrelated with every bounded multiplicative function: a Lean proof
 
-> **Status.** AI-generated (Claude, Anthropic); maintained by Jess Liu. The mathematics, the Lean code and this README
+> **Status.** AI-generated (Claude, Anthropic); maintained by Jessica Liu. The mathematics, the Lean code and this README
 > were produced by Claude agents in an automated research program. No human expert has checked the mathematics.
 > The Lean statement was reviewed against the mathematics by an independent AI reviewer (verdict: faithful), and the
 > Lean kernel checks the proof. Novelty is provisional.
@@ -139,7 +139,7 @@ rerun.
 
 ## Authorship
 
-AI-generated (Claude, Anthropic); maintained by Jess Liu.
+AI-generated (Claude, Anthropic); maintained by Jessica Liu.
 
 ## License
 

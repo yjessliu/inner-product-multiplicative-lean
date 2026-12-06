@@ -5,7 +5,7 @@ authors:
   - name: "Claude (Anthropic) research agents"
 contact:
   - family-names: Liu
-    given-names: Jess
+    given-names: Jessica
 version: "1.0"
 date-released: 2026-12-06
 license: Apache-2.0
